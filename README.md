@@ -2,14 +2,23 @@
 
 MyKandang adalah web katalog dan pemesanan ternak yang membantu pengunjung menemukan hewan, membandingkan pilihan, dan mengatur pemesanan secara daring. Web dirancang agar nyaman digunakan melalui laptop maupun ponsel.
 
-## Fitur utama
+## Fitur Customer
 
-- Menjelajahi katalog dengan pencarian, kategori, dan filter.
-- Melihat detail dan ulasan, serta membandingkan hingga tiga hewan.
-- Menyimpan hewan favorit dan mengelola keranjang.
-- Memesan dengan pilihan kirim kurir atau ambil di kandang, lalu menentukan alamat dan jadwal serah-terima.
-- Memantau pesanan dan menerima notifikasi, serta menghubungi bantuan melalui chat.
-- Panel admin untuk mengelola katalog, kategori, pesanan, akun, dan percakapan.
+- **Katalog hewan:** mencari hewan, memilih kategori, memakai filter dan pengurutan, lalu melihat informasi seperti harga, stok, ras, umur, dan kondisi kesehatan.
+- **Detail dan perbandingan:** melihat foto serta ulasan hewan, lalu membandingkan hingga tiga hewan berdampingan.
+- **Wishlist dan keranjang:** menyimpan hewan favorit, menambahkan hewan ke keranjang, mengubah jumlah, atau menghapus item.
+- **Pemesanan:** memesan langsung atau melalui keranjang; memilih kirim kurir atau ambil di kandang; memilih alamat dan jadwal serah-terima; serta menentukan metode pembayaran.
+- **Pesanan dan ulasan:** melihat status pesanan, membatalkan pesanan yang masih menunggu, menyelesaikan pesanan yang sudah dibayar, dan memberi ulasan setelah pesanan selesai.
+- **Akun dan bantuan:** memperbarui profil dan kata sandi, menyimpan beberapa alamat, melihat notifikasi, serta mengirim pesan ke tim MyKandang atau bertanya tentang hewan tertentu.
+
+## Fitur Admin
+
+- **Dashboard:** melihat ringkasan jumlah pengguna, data hewan, pesanan yang menunggu, dan pembayaran yang belum dibayar.
+- **Kelola kategori:** menambah, mengubah, dan menghapus kategori. Kategori yang masih dipakai tidak dapat dihapus.
+- **Kelola katalog:** menambah dan mengubah data hewan, termasuk kategori, detail, harga, stok, status, deskripsi, dan foto. Data hewan yang sudah memiliki transaksi atau ulasan dipertahankan untuk menjaga riwayat.
+- **Kelola pesanan:** melihat pesanan pelanggan dan memperbarui status pesanan maupun status pembayaran.
+- **Kelola akun:** melihat daftar pengguna dan menghapus akun pelanggan. Akun admin dilindungi dari penghapusan.
+- **Kelola percakapan:** membaca dan membalas pesan pelanggan, serta menghapus percakapan.
 
 ## Alur pemesanan
 
