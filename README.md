@@ -37,8 +37,8 @@ Kamu juga dapat membuat akun pelanggan sendiri melalui halaman daftar.
 
 - **Frontend:** HTML, CSS, dan JavaScript untuk halaman katalog, akun, pemesanan, chat, dan panel admin.
 - **Backend:** Node.js dan Express untuk menjalankan logika aplikasi, memproses permintaan, dan mengatur akses berdasarkan role.
-- **API:** endpoint berbasis HTTP/JSON yang menghubungkan frontend dengan backend untuk fitur akun, katalog, keranjang, pesanan, ulasan, dan chat.
-- **Database:** PostgreSQL untuk menyimpan data pengguna, hewan, kategori, keranjang, pesanan, ulasan, dan percakapan.
+- **API:** endpoint berbasis JSON yang menghubungkan frontend dengan backend. Di web publik, API diakses melalui HTTPS pada domain MyKandang; saat dijalankan lokal, API menggunakan alamat localhost.
+- **Database:** PostgreSQL di Supabase untuk menyimpan data pengguna, hewan, kategori, keranjang, pesanan, ulasan, dan percakapan.
 - **Penyimpanan foto:** Supabase Storage untuk foto hewan yang diunggah melalui panel admin.
 - **Hosting:** Vercel untuk menyediakan web agar dapat diakses secara online.
 
