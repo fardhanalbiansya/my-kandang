@@ -9,7 +9,7 @@ MyKandang adalah web katalog dan pemesanan ternak yang membantu pengunjung menem
 - **Wishlist dan keranjang:** menyimpan hewan favorit, menambahkan hewan ke keranjang, mengubah jumlah, atau menghapus item.
 - **Pemesanan:** memesan langsung atau melalui keranjang; memilih kirim kurir atau ambil di kandang; memilih alamat dan jadwal serah-terima; serta menentukan metode pembayaran.
 - **Pesanan dan ulasan:** melihat status pesanan, membatalkan pesanan yang masih menunggu, menyelesaikan pesanan yang sudah dibayar, dan memberi ulasan setelah pesanan selesai.
-- **Akun dan bantuan:** memperbarui profil dan kata sandi, menyimpan beberapa alamat, melihat notifikasi, serta mengirim pesan ke tim MyKandang atau bertanya tentang hewan tertentu.
+- **Akun dan bantuan:** memperbarui profil dan kata sandi, menyimpan beberapa alamat, dan melihat notifikasi. Customer dapat menghubungi tim MyKandang melalui chat bantuan atau mengirim pertanyaan lewat chat penjual pada halaman detail hewan.
 
 ## Fitur Admin
 
@@ -35,6 +35,11 @@ Kamu juga dapat membuat akun pelanggan sendiri melalui halaman daftar.
 
 ## Teknologi
 
-HTML, CSS, dan JavaScript; Node.js dan Express; PostgreSQL; serta Supabase Storage untuk foto katalog.
+- **Frontend:** HTML, CSS, dan JavaScript untuk halaman katalog, akun, pemesanan, chat, dan panel admin.
+- **Backend:** Node.js dan Express untuk menjalankan logika aplikasi, memproses permintaan, dan mengatur akses berdasarkan role.
+- **API:** endpoint berbasis HTTP/JSON yang menghubungkan frontend dengan backend untuk fitur akun, katalog, keranjang, pesanan, ulasan, dan chat.
+- **Database:** PostgreSQL untuk menyimpan data pengguna, hewan, kategori, keranjang, pesanan, ulasan, dan percakapan.
+- **Penyimpanan foto:** Supabase Storage untuk foto hewan yang diunggah melalui panel admin.
+- **Hosting:** Vercel untuk menyediakan web agar dapat diakses secara online.
 
 > **Catatan:** Pembayaran pada web ini masih berupa simulasi. Pesanan ditandai berhasil secara otomatis dan belum terhubung ke bank atau payment gateway.
