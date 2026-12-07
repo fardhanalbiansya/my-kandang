@@ -17,7 +17,12 @@ Pilih hewan dari katalog, lanjutkan ke pemesanan, tentukan cara dan jadwal serah
 
 ## Coba web
 
-Buka **[MyKandang](https://mykandang-app.vercel.app/)** dan daftar untuk menggunakan fitur pelanggan. Panel admin hanya tersedia bagi akun dengan akses staff admin.
+Buka **[MyKandang](https://mykandang-app.vercel.app/)**. Gunakan akun berikut untuk mencoba web:
+
+- **Admin:** `adminmykandang@gmail.com` · Kata sandi: `admin123*`
+- **Pelanggan:** `fardhanalbiansya10@gmail.com` · Kata sandi: `fardhan123`
+
+Kamu juga dapat membuat akun pelanggan sendiri melalui halaman daftar.
 
 ## Teknologi
 
